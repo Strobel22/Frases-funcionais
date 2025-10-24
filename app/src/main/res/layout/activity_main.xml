@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+   <View
+       android:layout_width="wrap_content"
+       android:layout_height="50dp"
+       android:background="#8E24AA"/>
+
+    <ImageView
+       android:id="@+id/image_all"
+        app:srcCompat="@drawable/baseline_all_inclusive_24"
+       android:layout_width="45dp"
+       android:layout_height="45dp"
+       android:layout_marginStart="32dp"
+       android:tint="@color/white"
+       />
+
+    <ImageView
+        android:id="@+id/image_happy"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        app:srcCompat="@drawable/baseline_insert_emoticon_24"
+        android:layout_centerHorizontal="true"
+        android:tint="@color/white"
+        />
+
+    <ImageView
+        android:id="@+id/image_sun"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        app:srcCompat="@drawable/baseline_light_mode_24"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="32dp"
+        android:tint="@color/white"
+        />
+
+    <TextView
+        android:id="@+id/text_view_frase"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Riscos devem ser corridos, porque o maior perigo é não arriscar nada"
+        android:gravity="center"
+        android:textSize="20sp"
+        android:layout_margin="10dp"
+        android:layout_centerInParent="true"
+        android:layout_centerHorizontal="true"
+        android:textStyle="bold"/>
+
+ <View
+     android:layout_width="99dp"
+     android:layout_height="7dp"
+     android:layout_below="@+id/text_view_frase"
+     android:layout_centerHorizontal="true"
+     android:layout_marginTop="45dp"
+     android:background="#8E24AA"
+     android:elevation="4dp" />
+
+ <Button
+     android:id="@+id/button_view_novaFrase"
+     android:layout_width="wrap_content"
+     android:layout_height="wrap_content"
+     android:text="Nova Frase"
+     android:backgroundTint="#8E24AA"
+     android:layout_centerHorizontal="true"
+     android:layout_alignParentBottom="true"
+     android:layout_marginBottom="32dp"/>
+
+</RelativeLayout>
